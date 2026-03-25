@@ -1,0 +1,102 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    --background: 0.08 0.008 285;
+    --foreground: 0.94 0.01 285;
+    --card: 0.12 0.01 285;
+    --card-foreground: 0.94 0.01 285;
+    --popover: 0.14 0.012 285;
+    --popover-foreground: 0.94 0.01 285;
+    --primary: 0.65 0.22 290;
+    --primary-foreground: 0.08 0.008 285;
+    --secondary: 0.16 0.015 285;
+    --secondary-foreground: 0.94 0.01 285;
+    --muted: 0.16 0.015 285;
+    --muted-foreground: 0.55 0.02 285;
+    --accent: 0.55 0.19 200;
+    --accent-foreground: 0.08 0.008 285;
+    --destructive: 0.65 0.22 25;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.94 0 0 / 8%;
+    --input: 0.94 0 0 / 12%;
+    --ring: 0.65 0.22 290;
+    --chart-1: 0.65 0.22 290;
+    --chart-2: 0.55 0.19 200;
+    --chart-3: 0.65 0.22 340;
+    --chart-4: 0.65 0.18 160;
+    --chart-5: 0.7 0.2 60;
+    --sidebar: 0.1 0.01 285;
+    --sidebar-foreground: 0.94 0.01 285;
+    --sidebar-primary: 0.65 0.22 290;
+    --sidebar-primary-foreground: 0.08 0.008 285;
+    --sidebar-accent: 0.16 0.015 285;
+    --sidebar-accent-foreground: 0.94 0.01 285;
+    --sidebar-border: 0.94 0 0 / 8%;
+    --sidebar-ring: 0.65 0.22 290;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", sans-serif;
+    background-color: #0a0a0f;
+    color: #eaeaf2;
+  }
+}
+
+.neon-glow-purple {
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.4), 0 0 40px rgba(168, 85, 247, 0.2);
+}
+.neon-glow-cyan {
+  box-shadow: 0 0 20px rgba(6, 182, 212, 0.4), 0 0 40px rgba(6, 182, 212, 0.2);
+}
+.neon-glow-pink {
+  box-shadow: 0 0 20px rgba(236, 72, 153, 0.4), 0 0 40px rgba(236, 72, 153, 0.2);
+}
+.glass-card {
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.gradient-text {
+  background: linear-gradient(135deg, #a855f7, #ec4899, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.neon-border-purple {
+  border-color: rgba(168, 85, 247, 0.5);
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.3);
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+.skeleton-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.04) 25%,
+    rgba(255, 255, 255, 0.08) 50%,
+    rgba(255, 255, 255, 0.04) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
